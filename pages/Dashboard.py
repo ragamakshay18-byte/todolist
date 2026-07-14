@@ -138,7 +138,7 @@ else:
         elif action in (constants.ACTION_COMPLETED, constants.ACTION_RESTORED):
             action_class = "history-action-complete"
             
-        task_id = log.get("task_id", "")
+        task_id = log.get("task_id") or ""
         task_details = ""
         
         if log.get("new_value"):
@@ -146,12 +146,13 @@ else:
         elif log.get("old_value"):
             task_details = f" - Title: **{log['old_value'].get('title')}**"
             
+        task_ref = f' on task <code style="font-size: 0.8rem;">{task_id[:8]}...</code>' if task_id else ""
+            
         st.markdown(
             f'<div class="history-item">'
             f'<span style="font-size: 0.85rem; color:#7F8C8D;">[{ts}]</span> '
             f'<strong>{user}</strong> performed '
-            f'<span class="{action_class}">{action}</span> on task '
-            f'<code style="font-size: 0.8rem;">{task_id[:8]}...</code>{task_details}'
+            f'<span class="{action_class}">{action}</span>{task_ref}{task_details}'
             f'</div>',
             unsafe_allow_html=True
         )

@@ -137,7 +137,7 @@ else:
         action = log.get("action", "")
         ts = helpers.format_timestamp(log.get("timestamp", ""))
         user = log.get("username", "User")
-        task_id = log.get("task_id", "")
+        task_id = log.get("task_id") or ""
         old_val = log.get("old_value")
         new_val = log.get("new_value")
         

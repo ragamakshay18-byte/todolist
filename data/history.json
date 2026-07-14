@@ -223,5 +223,112 @@
         "new_value": null,
         "timestamp": "2026-07-14T19:51:30.684241",
         "username": "User"
+    },
+    {
+        "id": "9b038cf7-c5ed-4358-94ef-5e50c7cc880c",
+        "task_id": "a0cec060-76ab-45ed-b16f-21513f3fb1bf",
+        "action": "Created",
+        "old_value": null,
+        "new_value": {
+            "id": "a0cec060-76ab-45ed-b16f-21513f3fb1bf",
+            "title": "Read book",
+            "description": "Read 2 chapters of Python Design Patterns",
+            "priority": "High",
+            "category": "Personal",
+            "due_date": "2026-07-15",
+            "reminder": false,
+            "tags": [
+                "learning",
+                "python"
+            ],
+            "status": "Pending",
+            "created_at": "2026-07-14T22:48:36.141748",
+            "updated_at": "2026-07-14T22:48:36.141766"
+        },
+        "timestamp": "2026-07-14T22:48:36.149630",
+        "username": "User"
+    },
+    {
+        "id": "9a5761ea-f66b-47e6-a577-3c387591a906",
+        "task_id": "a0cec060-76ab-45ed-b16f-21513f3fb1bf",
+        "action": "Completed",
+        "old_value": {
+            "id": "a0cec060-76ab-45ed-b16f-21513f3fb1bf",
+            "title": "Read book",
+            "description": "Read 2 chapters of Python Design Patterns",
+            "priority": "High",
+            "category": "Personal",
+            "due_date": "2026-07-15",
+            "reminder": false,
+            "tags": [
+                "learning",
+                "python"
+            ],
+            "status": "Pending",
+            "created_at": "2026-07-14T22:48:36.141748",
+            "updated_at": "2026-07-14T22:48:36.141766"
+        },
+        "new_value": {
+            "id": "a0cec060-76ab-45ed-b16f-21513f3fb1bf",
+            "title": "Read book",
+            "description": "Read 2 chapters of Python Design Patterns",
+            "priority": "High",
+            "category": "Personal",
+            "due_date": "2026-07-15",
+            "reminder": false,
+            "tags": [
+                "learning",
+                "python"
+            ],
+            "status": "Completed",
+            "created_at": "2026-07-14T22:48:36.141748",
+            "updated_at": "2026-07-14T22:48:36.159722"
+        },
+        "timestamp": "2026-07-14T22:48:36.168751",
+        "username": "User"
+    },
+    {
+        "id": "2da4fde0-d2ed-4f1f-9f15-a56a5a804382",
+        "task_id": "7093c226-6e1d-410d-bc73-e38a6f7d9ee3",
+        "action": "Created",
+        "old_value": null,
+        "new_value": {
+            "id": "7093c226-6e1d-410d-bc73-e38a6f7d9ee3",
+            "title": "Buy orange milk juice",
+            "description": "",
+            "priority": "Low",
+            "category": "Shopping",
+            "due_date": "2026-07-15",
+            "reminder": false,
+            "tags": [
+                "groceries"
+            ],
+            "status": "Pending",
+            "created_at": "2026-07-14T22:48:36.179010",
+            "updated_at": "2026-07-14T22:48:36.179025"
+        },
+        "timestamp": "2026-07-14T22:48:36.187607",
+        "username": "User"
+    },
+    {
+        "id": "5c32260d-1e7d-4d13-b150-d2ad4a12b5d7",
+        "task_id": "c2123116-23f7-4e53-b616-0063a8997139",
+        "action": "Created",
+        "old_value": null,
+        "new_value": {
+            "id": "c2123116-23f7-4e53-b616-0063a8997139",
+            "title": "Finish project milestones",
+            "description": "",
+            "priority": "High",
+            "category": "Work",
+            "due_date": "2026-07-15",
+            "reminder": false,
+            "tags": [],
+            "status": "Pending",
+            "created_at": "2026-07-14T22:48:36.198033",
+            "updated_at": "2026-07-14T22:48:36.198051"
+        },
+        "timestamp": "2026-07-14T22:48:36.207433",
+        "username": "User"
     }
 ]
