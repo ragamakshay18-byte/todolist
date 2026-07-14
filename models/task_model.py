@@ -20,12 +20,12 @@ class Task(BaseModel):
     reminder: bool = False
     tags: List[str] = Field(default_factory=list)
     status: str = "Pending"
-    created_at: str = Field(default_factory=lambda: datetime.now().isoformat())
-    updated_at: str = Field(default_factory=lambda: datetime.now().isoformat())
+    created_at: str = Field(default_factory=lambda: datetime.now().replace(microsecond=0).isoformat())
+    updated_at: str = Field(default_factory=lambda: datetime.now().replace(microsecond=0).isoformat())
 
     def update_timestamp(self):
         """Update the updated_at timestamp to current time."""
-        self.updated_at = datetime.now().isoformat()
+        self.updated_at = datetime.now().replace(microsecond=0).isoformat()
 
     def to_dict(self) -> dict:
         """Serialize Task to a dictionary."""
@@ -45,7 +45,7 @@ class HistoryItem(BaseModel):
     action: str
     old_value: Optional[dict] = None
     new_value: Optional[dict] = None
-    timestamp: str = Field(default_factory=lambda: datetime.now().isoformat())
+    timestamp: str = Field(default_factory=lambda: datetime.now().replace(microsecond=0).isoformat())
     username: str = "User"
 
     def to_dict(self) -> dict:

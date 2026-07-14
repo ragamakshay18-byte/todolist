@@ -1,2 +1,8 @@
 .env
 .env
+logs/app.log
+data/history.json
+logs/app.log
+data/history.json
+__pycache__/
+*.pyc
