@@ -1,0 +1,126 @@
+/* 
+Modern Glassmorphism & Custom Styling for the To-Do List Application
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+/* Apply font globally to Streamlit containers */
+.stApp {
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Glassmorphism Container Card */
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* Custom CSS Badge styling */
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+/* Priority specific overrides */
+.badge-low {
+    background-color: #95A5A6;
+    color: #FFFFFF;
+}
+
+.badge-medium {
+    background-color: #F1C40F;
+    color: #000000;
+}
+
+.badge-high {
+    background-color: #E74C3C;
+    color: #FFFFFF;
+}
+
+/* Sidebar Styling enhancements */
+.sidebar .sidebar-content {
+    background-image: linear-gradient(180deg, rgba(20,24,33,1) 0%, rgba(10,12,17,1) 100%);
+}
+
+/* Styled Metric cards */
+div[data-testid="stMetricValue"] {
+    font-weight: 700;
+    font-size: 2.2rem;
+    background: linear-gradient(45deg, #FF8a00, #e52e71);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Task row highlight transition */
+.task-row {
+    padding: 12px 15px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.02);
+    margin-bottom: 8px;
+    border-left: 4px solid #7f8c8d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-row.high {
+    border-left-color: #E74C3C;
+}
+
+.task-row.medium {
+    border-left-color: #F1C40F;
+}
+
+.task-row.low {
+    border-left-color: #2ECC71;
+}
+
+/* Activity history item */
+.history-item {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 10px 0;
+}
+
+.history-action-create { color: #2ECC71; font-weight: bold; }
+.history-action-update { color: #3498DB; font-weight: bold; }
+.history-action-delete { color: #E74C3C; font-weight: bold; }
+.history-action-complete { color: #9B59B6; font-weight: bold; }
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
